@@ -124,3 +124,5 @@ Open [http://localhost:3000](http://localhost:3000). API documentation is availa
 2. Add a repository, choose its branch, and start indexing.
 3. When the job is indexed, select it in the workspace and ask a question.
 4. Read the streamed answer and open its cited source locations for context.
+
+<a href="https://www.buymeacoffee.com/siddhanttotade"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a pizza&emoji=🍕&slug=siddhanttotade&button_colour=00ccc9&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /></a>
